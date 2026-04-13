@@ -1,3 +1,1 @@
-print("hello")
-print("world")
-print("tell his world")
+print("wo shi xiao ren ")
